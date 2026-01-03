@@ -2,13 +2,16 @@
 
 De-emphasize sponsored content, videos with low view counts, and outdated uploads on YouTube.
 
-## Installation
+### Easy Install
+Install the script directly via Greasy Fork:
+[https://greasyfork.org/en/scripts/561303-youtube-feed-purifier](https://greasyfork.org/en/scripts/561303-youtube-feed-purifier)
 
+### Manual Install
 1. Install a UserScript manager extension such as Tampermonkey, Violentmonkey, or Greasemonkey.
 2. Create a new script in your manager's dashboard.
 3. Copy the full content of `script.js` into the editor.
 4. Save the script and refresh YouTube.
-
+5. 
 ## Preview
 
 ### Filtering Results
