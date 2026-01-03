@@ -9,15 +9,13 @@
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
 // @grant        GM_addStyle
-// @require      https://cdn.jsdelivr.net/npm/luxon@3.3.0/build/global/luxon.min.js
+// @license      MIT
 // ==/UserScript==
 
 (function() {
     'use strict';
 
-    const DateTime = luxon.DateTime;
-
-    // Add custom CSS for our UI - UPDATED FOR ROBUST BUTTON POSITIONING
+    // Add custom CSS for our UI
     GM_addStyle(`
     /* YouTube Feed Purifier - Scoped Styling */
     .yt-purifier-settings-modal {
