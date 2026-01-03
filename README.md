@@ -2,16 +2,19 @@
 
 De-emphasize sponsored content, videos with low view counts, and outdated uploads on YouTube.
 
+**Why**: the modern YouTube feed is a mess. Between relentless "Sponsored" posts, videos with double-digit views, and years-old uploads, finding something relevant is difficult. 
+This tool doesn't hide them entirely (which can break the layout) but instead greys them out and disables them to reduce visual distraction.
+
 ### Easy Install
 Install the script directly via Greasy Fork:
-[https://greasyfork.org/en/scripts/561303-youtube-feed-purifier](https://greasyfork.org/en/scripts/561303-youtube-feed-purifier)
+[link](https://greasyfork.org/en/scripts/561303-youtube-feed-purifier).
 
 ### Manual Install
 1. Install a UserScript manager extension such as Tampermonkey, Violentmonkey, or Greasemonkey.
 2. Create a new script in your manager's dashboard.
 3. Copy the full content of `script.js` into the editor.
 4. Save the script and refresh YouTube.
-5. 
+
 ## Preview
 
 ### Filtering Results
@@ -29,7 +32,7 @@ The script includes a built-in settings modal to customize filtering thresholds 
 
 This script interacts directly with the YouTube DOM. Significant updates to YouTube's site layout may cause the filters to fail until the script is updated to match the new structure.
 
-## Development and AI Notice
+## AI Notice
 
 This project was developed with the assistance of Artificial Intelligence.
 
